@@ -1,9 +1,6 @@
 [url=https://github.com/MusicManiac/EvolvingTraitsWorld/blob/main/CHANGELOG.md](Properly formatted changelog can be found here)[/url]
 
-v.14.6.4
+v.14.6.5
 
-- Translations:
-  - Translations gained 202 completed entries across 2 languages since v.14.6.3: +177 PTBR, +25 KO.
-  - Existing translations revised: 24 across 2 languages: 19 PTBR, 5 KO.
-  - Overall completion changed from 69.75% to 71.22%. [url=https://weblate.musicmaniac.dev/engage/evolving-traits-world-etw/]Contribute or fix few lines on Weblate[/url].
-  - Want your language added so you can translate it? Let me know.
+- Fix:
+  - Fixed incorrect Fear of Locations and Outdoorsy labels positioning

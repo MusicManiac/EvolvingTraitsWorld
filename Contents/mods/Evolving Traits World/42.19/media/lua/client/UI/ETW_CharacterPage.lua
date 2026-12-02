@@ -3306,7 +3306,7 @@ function ISETWUI:createChildren()
 			if ETW_CommonLogicChecks.OutdoorsmanShouldExecute(player) then
 				str = "- " .. getCachedTraitUIName(CharacterTrait.OUTDOORSMAN)
 				self.labelOutdoorsmanLose = ISLabel:new(
-					barOneThirdPosition - strLen(textManager, str) / 2,
+					barOneFourthPosition - strLen(textManager, str) / 2,
 					y,
 					FONT_HGT_SMALL,
 					str,
@@ -3322,7 +3322,7 @@ function ISETWUI:createChildren()
 
 				str = "+ " .. getCachedTraitUIName(CharacterTrait.OUTDOORSMAN)
 				self.labelOutdoorsmanGain = ISLabel:new(
-					barTwoThirdPosition - strLen(textManager, str) / 2,
+					barThreeFourthPosition - strLen(textManager, str) / 2,
 					y,
 					FONT_HGT_SMALL,
 					str,
@@ -3365,7 +3365,7 @@ function ISETWUI:createChildren()
 			if ETW_CommonLogicChecks.FearOfLocationsSystemShouldExecute(player) then
 				str = "+ " .. getCachedTraitUIName(CharacterTrait.AGORAPHOBIC)
 				self.labelAgoraphobicGain = ISLabel:new(
-					barOneThirdPosition - strLen(textManager, str) / 2,
+					barOneFourthPosition - strLen(textManager, str) / 2,
 					y,
 					FONT_HGT_SMALL,
 					str,
@@ -3381,7 +3381,7 @@ function ISETWUI:createChildren()
 
 				str = "- " .. getCachedTraitUIName(CharacterTrait.AGORAPHOBIC)
 				self.labelAgoraphobicLose = ISLabel:new(
-					barTwoThirdPosition - strLen(textManager, str) / 2,
+					barThreeFourthPosition - strLen(textManager, str) / 2,
 					y,
 					FONT_HGT_SMALL,
 					str,
@@ -3422,7 +3422,7 @@ function ISETWUI:createChildren()
 
 				str = "+ " .. getCachedTraitUIName(CharacterTrait.CLAUSTROPHOBIC)
 				self.labelClaustrophobicGain = ISLabel:new(
-					barOneThirdPosition - strLen(textManager, str) / 2,
+					barOneFourthPosition - strLen(textManager, str) / 2,
 					y,
 					FONT_HGT_SMALL,
 					str,
@@ -3438,7 +3438,7 @@ function ISETWUI:createChildren()
 
 				str = "- " .. getCachedTraitUIName(CharacterTrait.CLAUSTROPHOBIC)
 				self.labelClaustrophobicLose = ISLabel:new(
-					barTwoThirdPosition - strLen(textManager, str) / 2,
+					barThreeFourthPosition - strLen(textManager, str) / 2,
 					y,
 					FONT_HGT_SMALL,
 					str,

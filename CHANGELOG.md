@@ -1,5 +1,12 @@
+## v.14.6.5
+###### 26 Nov 2026
+
+- Fix:
+  - Fixed incorrect Fear of Locations and Outdoorsy labels positioning
+
 ## v.14.6.4
 ###### 26 Nov 2026
+
 - Translations:
   - Translations gained 202 completed entries across 2 languages since v.14.6.3: +177 PTBR, +25 KO.
   - Existing translations revised: 24 across 2 languages: 19 PTBR, 5 KO.
@@ -8,6 +15,7 @@
 
 ## v.14.6.3
 ###### 04 Nov 2026
+
 - Translations:
   - Translations gained 41 completed entries across 3 languages since v.14.6.2: +36 ES, +3 KO, +2 RU.
   - Existing translations revised: 488 across 2 languages: 487 RU, 1 ES.
