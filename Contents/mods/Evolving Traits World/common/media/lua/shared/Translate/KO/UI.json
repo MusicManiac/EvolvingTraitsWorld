@@ -194,7 +194,7 @@
     "UI_trait_HomichlophileDesc": "안개 속이 아늑하게 느껴집니다. 안개 낀 날씨의 실외에서 안정감을 느낍니다. 안개농도에 따라 스트레스와 공황이 천천히 줄어듭니다.",
     "UI_trait_Homichlophobia": "안개공포증",
     "UI_trait_HomichlophobiaDesc": "안개 속에서 긴장을 풀 수 없고 스트레스가 느껴집니다. 안개 낀 날씨에서 실외로 나가는 것이 두렵습니다. 안개농도에 따라 천천히 스트레스와 공황상태가 증가합니다(50%% 까지).",
-    "UI_trait_IdealWeight": "",
+    "UI_trait_IdealWeight": "이상적인 몸무게",
     "UI_trait_IdealWeightDesc": "",
     "UI_trait_Immunocompromised": "",
     "UI_trait_ImmunocompromisedDesc": "",

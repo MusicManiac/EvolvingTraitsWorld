@@ -22,8 +22,8 @@
 
         "ES": {
             "total": 750,
-            "translated": 317,
-            "needs_editing": 0
+            "translated": 311,
+            "needs_editing": 6
         },
 
         "FR": {
@@ -52,7 +52,7 @@
 
         "PTBR": {
             "total": 750,
-            "translated": 141,
+            "translated": 750,
             "needs_editing": 0
         },
 
